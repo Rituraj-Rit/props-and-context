@@ -53,7 +53,7 @@ import { nanoid } from "nanoid";
 import React, { useContext, useState } from "react";
 import { useForm } from "react-hook-form";
 import { toast } from "react-toastify";
-import { toducontext } from "../../Wrapper";
+import { toducontext } from "../Wrapper";
 
 const Create = () => {
   let [todu, setTodu] = useContext(toducontext)

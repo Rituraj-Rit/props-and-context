@@ -1,6 +1,6 @@
 import React, { useContext } from "react";
 import { toast } from "react-toastify";
-import { toducontext } from "../../Wrapper";
+import { toducontext } from "../Wrapper";
 
 const Read = () => {
 
